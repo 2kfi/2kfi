@@ -25,24 +25,7 @@ Medical student from Jordan, interested in networking, over-engineering cheap ha
 
 ---
 
-### – Connect With Me
 
-<p align="left">
-  <a href="https://linkedin.com/in/2kfi/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/2kf.ii" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://2kfi.karak.qzz.io" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:arkan.fakoseh@gmail.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
----
 
 ### – GitHub Stats
 
@@ -55,6 +38,18 @@ Medical student from Jordan, interested in networking, over-engineering cheap ha
 
 
 ![](https://komarev.com/ghpvc/?username=2kfi&color=gray)
+
+### – Connect With Me
+
+---
+<p align="left">
+  <a href="https://linkedin.com/in/2kfi/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="mailto:arkan.fakoseh@gmail.com" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
 
 bad spilling :
 Arkan faqoseh
