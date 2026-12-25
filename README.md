@@ -1,23 +1,11 @@
-<p align="center">
-  <a href="https://github.com/2kfi">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=7aa2f7&fontSize=36&height=50&width=794&text=Building%20the%20offline%20future." alt="Building the offline future." />
-  </a>
-</p>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=7aa2f7&center=true&vCenter=true&width=900&height=44&lines=Backend+engineering+meets+local+model+optimization.;Designing+lightweight+gateways%2C+proxies%2C+and+private+assistants." alt="Typing headlines" />
-</p>
-
-### – About Me
 
 Medical student from Jordan, interested in networking, over-engineering cheap hardware, running stuff on Atom mini-computers, programming, developing privacy-first technology for passive Houses.
 
 *  &nbsp;I'm currently learning **AI/ML, C++, Python, and Linux.**  
-*  &nbsp;I'm currently working on **Ron-agent, LLM-pico, Mada-Linux, and Najim's Ecosystem.**  
-*  &nbsp;I'm looking for help with **EVERYTHING, i really need a team.**  
+*  &nbsp;I'm currently working on **LLM-pico, Gocacher, SAPIE and OpenVoodoo .**  
 *  &nbsp;Fun fact: **I started using linux at the age of 14.**
 
 ---
-
 ### 🛠️ Tech Stack
 
 <p align="left">
@@ -69,6 +57,7 @@ Medical student from Jordan, interested in networking, over-engineering cheap ha
 ![](https://komarev.com/ghpvc/?username=2kfi&color=gray)
 
 bad spilling :
+Arkan faqoseh
 arkan fakoseh
 أركان فقوسة
 اركان فقوسه
